@@ -1,0 +1,7 @@
+venv/
+dataset/
+model.yml
+names.json
+attendance.csv
+__pycache__/
+.DS_Store
